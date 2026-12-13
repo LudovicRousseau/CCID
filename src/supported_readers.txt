@@ -852,6 +852,9 @@
 # Route1
 0x13FE:0xC831:Route1 MobiKEY Fusion3
 
+# RS-Key
+0x1209:0xF1D2:RS-Key Security Key
+
 # SafeNet
 0x0529:0x0602:SafeNet eToken 7300
 0x0529:0x0620:SafeNet eToken 5100
