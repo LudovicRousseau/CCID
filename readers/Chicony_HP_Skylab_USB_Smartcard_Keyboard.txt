@@ -2,7 +2,7 @@
   iManufacturer: Chicony
  idProduct: 0x1469
   iProduct: HP Skylab USB Smartcard Keyboard
- bcdDevice: 2.11 (firmware release?)
+ bcdDevice: 2.17 (firmware release?)
  bLength: 9
  bDescriptorType: 4
  bInterfaceNumber: 1
@@ -29,11 +29,11 @@
   dwDefaultClock: 4.800 MHz
   dwMaximumClock: 12.000 MHz
   bNumClockSupported: 0 (will use whatever is returned)
-   IFD does not support GET CLOCK FREQUENCIES request: Resource temporarily unavailable
+   IFD does not support GET CLOCK FREQUENCIES request: LIBUSB_ERROR_PIPE
   dwDataRate: 12903 bps
   dwMaxDataRate: 412903 bps
   bNumDataRatesSupported: 0 (will use whatever is returned)
-   IFD does not support GET_DATA_RATES request: Resource temporarily unavailable
+   IFD does not support GET_DATA_RATES request: LIBUSB_ERROR_PIPE
   dwMaxIFSD: 254
   dwSynchProtocols: 0x00000000
   dwMechanical: 0x00000000
